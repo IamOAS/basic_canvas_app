@@ -2,7 +2,7 @@
 
 A basic Flutter application that allows users to draw on a canvas with customisable brush settings and live preview functionality.
 
-* FEATURES
+** FEATURES
 1. Drawing Canvas
 - Smooth drawing with touch or mouse input.
 - Implemented with Flutter's CustomPainter for efficient rendering.
@@ -25,13 +25,12 @@ A basic Flutter application that allows users to draw on a canvas with customisa
 - Stacked vertical layout on smaller screens.
 - Font sizes and spacing adjust based on screen size.
 
-** ARCHITECTURE
-* STATE MANAGEMENT
+** STATE MANAGEMENT
 - Uses the Provider package for reactive state management.
 - All drawing state managed in DrawingProvider.
 - Uses Provider's Selector widget to minimise unnecessary rebuilds.
 
-* COMPONENTS
+** COMPONENTS
 1. Models
 - Stroke: Represents a single drawing stroke with points and paint properties.
 - Normalised Coordinates: Strokes are stored in normalised coordinates (0.0 to 1.0) for adapting the canvas to different screen sizes.
@@ -48,7 +47,7 @@ A basic Flutter application that allows users to draw on a canvas with customisa
 - DrawingToolbar: Controls for brush size and colour selection.
 - ColourPicker: Extended colour selection dialog for more colour selection.
 
-* TECHNICAL IMPLEMENTATION
+** TECHNICAL IMPLEMENTATION
 1. Drawing System
 - GestureDetector captures pan gestures for drawing.
 - Each stroke collects normalised coordinate points.
@@ -65,7 +64,7 @@ A basic Flutter application that allows users to draw on a canvas with customisa
 - Uses Selector widgets to rebuild only when specific state changes.
 - Strokes are stored efficiently in normalised coordinates.
 
-* HOW TO USE THE APP
+** HOW TO USE THE APP
 - Tap and drag on the white canvas area to draw.
 - Use the slider to change brush thickness (1-50px).
 - Colours: 
@@ -74,7 +73,7 @@ A basic Flutter application that allows users to draw on a canvas with customisa
 - Preview Changes: Watch the brush preview update in real-time.
 - Clear Canvas: Tap the clear button to clear the canvas and remove all drawings.
 
-* ASSUMPTIONS MADE
+** ASSUMPTIONS MADE
 Based on the project requirements, the following assumptions were made during development:
 1. Drawing Canvas:
 - Users will primarily draw continuous strokes rather than discrete shapes.
@@ -104,7 +103,7 @@ Based on the project requirements, the following assumptions were made during de
 - Smooth drawing experience on modern mobile devices and tablet responsiveness are the priorities.
 
 
-GETTING STARTED
+** GETTING STARTED
 A. Prerequisites
 - Flutter SDK
 - Dart SDK
